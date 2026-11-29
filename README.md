@@ -5,13 +5,13 @@
 ## 安裝
 
 ```bash
-pipx install git+https://github.com/<你的帳號>/pdf2md-tool.git
+pipx install git+https://github.com/Suiich/pdf2md-tool.git
 ```
 
 更新：
 
 ```bash
-pipx install --force git+https://github.com/<你的帳號>/pdf2md-tool.git
+pipx install --force git+https://github.com/Suiich/pdf2md-tool.git
 ```
 
 ## 使用
