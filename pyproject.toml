@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2md-tool"
+version = "0.3.0"
+description = "將特定排版格式的 PDF 轉換為 Markdown"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pymupdf>=1.24.3",
+]
+
+[project.scripts]
+pdf2md = "pdf2md_tool.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
